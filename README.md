@@ -20,7 +20,9 @@ Our objective is to simulate and visualize storm surge using advanced computer m
 
 ## Tutorials
 
-All tutorials require Python 3.15.2 and the shared packages in `requirements.txt` (`python3 -m pip install -r requirements.txt`). Each tutorial folder has its own README with input data and output details.
+All five Jupyter notebooks were tested with Python 3.15.2 and the package versions pinned in [requirements.txt](requirements.txt). The two NetCDF tutorials include their ADCIRC sample files.
+
+For local use, run `python -m pip install -r requirements.txt` from the repository root in a Python 3.15.2 virtual environment. Each tutorial README has notebook links, input data, and output details.
 
 | # | Tutorial | Description |
 |---|---|---|
@@ -29,15 +31,26 @@ All tutorials require Python 3.15.2 and the shared packages in `requirements.txt
 | 3 | [Creating Map Contours with Matplotlib](Creating%20Map%20Contours%20with%20Matplotlib/README.md) | Create contour maps from ADCIRC NetCDF data with Matplotlib. |
 | 4 | [Visualizing a Single NHC Track with Matplotlib](Visualizing%20a%20Single%20NHC%20Track%20with%20Matplotlib/README.md) | Render a single ATCF best-track file as a publication-style map. |
 | 5 | [Visualizing Multiple NHC Tracks with Matplotlib](Visualizing%20Multiple%20NHC%20Tracks%20with%20Matplotlib/README.md) | Plot the Atlantic best-track catalog as regional overview maps. |
-| 6 | [Calculating River Flow](Calculating%20River%20Flow/README.md) | Fit a stage-discharge curve and fetch historical RiverGages data. |
 
 ---
 
 ## License
 
-Code and documentation are released under CC BY-NC 4.0 (CC+).
+Project-owned tutorial code and written documentation are licensed under
+[Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/).
+See [LICENSE](LICENSE) for the full terms.
 
-Third-party data retain their original terms. See [ATTRIBUTION.md](ATTRIBUTION.md).
+**[CC+](https://wiki.creativecommons.org/wiki/CCPlus) — Additional permissions.**
+For inquiries about uses beyond CC BY-NC 4.0, such as commercial reuse, contact
+[CERA’s general inbox](mailto:info@coastalrisk.live). This notice does not grant
+additional rights; those require a separate agreement with the relevant rights
+holder.
+
+Third-party material retains its original terms. The CERA logo and example
+figures are not covered by this notice. See [ATTRIBUTION.md](ATTRIBUTION.md)
+for copyright notices and data sources.
+
+This change does not revoke MIT permissions already granted for earlier versions.
 
 ## Authors
 

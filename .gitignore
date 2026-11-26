@@ -58,9 +58,3 @@ venv.bak/
 *.swo
 .DS_Store
 Thumbs.db
-
-# Tutorial data
-*.nc
-*.nc.*
-!Analyzing NetCDF Files/maxele.63.nc
-!Creating Map Contours with Matplotlib/maxele_contouring.63.nc

@@ -14,7 +14,7 @@ Scientific geospatial datasets like climatological or oceanographic model result
 
 ## Getting Started
 
-Requires Python 3.15.2 and the shared packages in `requirements.txt`:
+For local use, install the shared packages from the repository root with Python 3.15.2:
 
 ```bash
 python3 -m pip install -r requirements.txt
@@ -24,33 +24,23 @@ python3 -m pip install -r requirements.txt
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/CERA-GROUP/Tutorials/blob/main/Analyzing%20NetCDF%20Files/cera_netcdf.ipynb)
 
-### Python standalone
-
-* Direct python script [file](cera_netcdf.py).
-* Check the tutorial [instructions](cera_netcdf.ipynb).
-
-### Input data
-
-* Place `maxele.63.nc` next to the notebook.
-
-Run the tutorial from this folder:
+Open [`cera_netcdf.ipynb`](cera_netcdf.ipynb) in Colab or launch it locally from the repository root:
 
 ```bash
 cd "Analyzing NetCDF Files"
-python3 cera_netcdf.py
-python3 cera_netcdf.py --output output_netcdf.txt
 jupyter lab cera_netcdf.ipynb
 ```
 
-### Command line options
+### Input data
 
-    cera_netcdf.py [-i INFILE] [-o OUTPUT]
+The tutorial includes [`maxele.63.nc`](maxele.63.nc) next to the notebook. In Colab, upload the file to the session before running the cells in order.
 
-optional:
-
-      -i | infile       NetCDF input file (default: maxele.63.nc)
-      -o | output       text report output file (default: output_netcdf.txt)
+To inspect a different file, update the filename in Sections 1.2 and 2.1.
 
 ## Example output
 
-The script writes a text report to `output_netcdf.txt` containing the dataset structure, variable metadata, dimensions, shapes, sample values, and the `zeta_max` range.
+The notebook displays the dataset structure, variable metadata, dimensions, shapes, sample values, and data ranges in its cell outputs.
+
+## License
+
+See the [repository license notice](../README.md#license) for terms and exceptions.

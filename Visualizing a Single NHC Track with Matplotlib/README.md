@@ -14,7 +14,7 @@ Render one ATCF best-track file into a publication-style map.
 
 ## Getting Started
 
-Requires Python 3.15.2 and the shared packages in `requirements.txt`:
+For local use, install the shared packages from the repository root with Python 3.15.2:
 
 ```bash
 python3 -m pip install -r requirements.txt
@@ -24,37 +24,23 @@ python3 -m pip install -r requirements.txt
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/CERA-GROUP/Tutorials/blob/main/Visualizing%20a%20Single%20NHC%20Track%20with%20Matplotlib/cera_single_track.ipynb)
 
-### Python standalone
-
-* Direct python script [file](cera_single_track.py).
-* Check the tutorial [instructions](cera_single_track.ipynb).
-
-### Input data
-
-* [`bal142024.dat`](bal142024.dat) is the Milton (2024) ATCF best-track file, bundled with this tutorial so it runs offline.
-
-Run the tutorial from this folder:
+Open [`cera_single_track.ipynb`](cera_single_track.ipynb) in Colab or launch it locally from the repository root:
 
 ```bash
 cd "Visualizing a Single NHC Track with Matplotlib"
-python3 cera_single_track.py bal142024.dat
-python3 cera_single_track.py bal142024.dat --output example_1_plot.png
-python3 cera_single_track.py bal142024.dat --output example_1_plot.png --no-show
 jupyter lab cera_single_track.ipynb
 ```
 
-### Command line options
+### Input data
 
-    cera_single_track.py [DAT_FILE] [-o OUTPUT] [--title TITLE] [--dpi DPI] [--no-show]
+[`bal142024.dat`](bal142024.dat) is the bundled Milton (2024) ATCF best-track file. In Colab, upload it to the session before running the cells in order.
 
-optional:
-
-      DAT_FILE          ATCF best-track file (default: bal142024.dat)
-      -o | output       save the map to this image file (default: example_1_plot.png)
-      --title           map title (default: Milton (2024) Best Track)
-      --dpi             resolution for the saved image (default: 300)
-      --no-show         do not open the interactive plot window
+To plot a different storm, replace `bal142024.dat` and update `STORM_NAME` and `YEAR` in Section 2.1. Set `DPI` there to change the saved image resolution.
 
 ## Example output
 
 ![Milton (2024) best track](example_1_plot.png)
+
+## License
+
+See the [repository license notice](../README.md#license) for terms and exceptions.
