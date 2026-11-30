@@ -42,10 +42,7 @@ See [LICENSE](LICENSE) for the full terms.
 
 **[CC+](https://wiki.creativecommons.org/wiki/CCPlus) — Additional permissions.**
 For inquiries about uses beyond CC BY-NC 4.0, such as commercial reuse, contact
-[CERA’s general inbox](mailto:info@coastalrisk.live). 
-
-Third-party material retains its original terms. The CERA logo and example
-figures are not covered by this notice. See [ATTRIBUTION.md](ATTRIBUTION.md)
+[CERA’s general inbox](mailto:info@coastalrisk.live). See [ATTRIBUTION.md](ATTRIBUTION.md)
 for copyright notices and data sources.
 
 ## Authors
